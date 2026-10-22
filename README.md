@@ -6,7 +6,6 @@
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=arnavdeore25&label=Profile%20Views&color=8A2BE2&style=for-the-badge" alt="Profile views"/>
 <img src="https://img.shields.io/badge/Status-Open%20to%20Work-00F5A0?style=for-the-badge&labelColor=0D1117" alt="Open to work"/>
 <img src="https://img.shields.io/badge/Based%20in-Bengaluru-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="Bengaluru"/>
 
