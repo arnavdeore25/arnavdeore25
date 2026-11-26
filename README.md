@@ -29,41 +29,6 @@ class Arnav:
     ask_me_about = ["Python", "Flask", "RAG pipelines", "Local LLMs (Ollama)", "SAP Build"]
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F6FEB,100:8A2BE2&height=3" width="100%"/>
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=26&duration=2000&pause=100000&color=1F6FEB&center=true&vCenter=true&repeat=false&width=500&height=45&lines=%F0%9F%9A%80+Featured+Projects" alt="Featured Projects"/>
-</div>
-
-### 🧳 Travel Planner AI · RAG-based
-Context-aware itinerary generation that returns structured travel plans in **under 5 seconds**.
-- RAG pipeline with **Flask, LangChain, HuggingFace embeddings and ChromaDB**
-- Data ingestion and vector storage workflow using web scraping and semantic search
-- **Google Gemini API** for structured JSON travel plans
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6446?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
-### 🪙 Prompt Token Optimizer · Chrome Extension
-Privacy-focused extension that compresses AI prompts with **local LLM inference (Ollama)**, so prompts never leave your machine.
-- Compression and validation pipeline that preserves URLs, numbers, code blocks, constraints and critical instructions
-- Token-savings analytics and fallback handling
-- Works with **ChatGPT, Claude and Gemini** on a **Manifest V3** architecture
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Chrome Extension](https://img.shields.io/badge/Manifest%20V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-
-### ⚔️ PyBattle · Competitive Coding Platform
-Backend for competitive coding modes with score tracking.
-- **Flask RESTful APIs** and score-tracking logic
-- **MySQL** for storing and managing user performance data
-
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1F6FEB,100:8A2BE2&height=3" width="100%"/>
 
