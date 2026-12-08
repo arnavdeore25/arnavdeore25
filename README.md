@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,45:1F6FEB,100:8A2BE2&height=240&section=header&text=Arnav%20Deore&fontSize=62&fontColor=FFFFFF&fontAlignY=38&desc=GenAI%20%26%20Backend%20Developer%20%7C%20MCA%20%40%20CHRIST%20University&descAlignY=60&descSize=18&descColor=E6EDF3&animation=twinkling" width="100%" alt="Arnav Deore - GenAI and Backend Developer"/>
+<img src="banner.svg" width="100%" alt="Arnav Deore - GenAI and Backend Developer"/>
 
 <img src="https://img.shields.io/badge/Status-Open%20to%20Internships%20%26%20Full--time-00F5A0?style=for-the-badge&labelColor=0D1117" alt="Open to internships and full-time roles"/>
 <img src="https://img.shields.io/badge/Based%20in-Bengaluru-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="Based in Bengaluru"/>
@@ -29,14 +29,9 @@ class Arnav:
 
 | Project | What it does | Highlights | Stack |
 |---|---|---|---|
-| ⭐ [**Prompt Token Optimizer**](https://github.com/arnavdeore25/Prompt-Token-Optimizer) | Web extension that cuts unnecessary tokens from prompts while preserving meaning and intent. | Runs against a local Ollama model, with a configurable target reduction and an optional meaning check. | JavaScript, Chrome Extension, Ollama |
-| ⭐ [**GraphMind RAG System**](https://github.com/arnavdeore25/GraphMind-RAG-System-for-Cross-Document-Retrieval) | Cross-document question answering that combines vector search with a knowledge graph. | Answers questions that span multiple documents by pairing semantic retrieval with graph relationships. | Python, RAG, Knowledge Graph |
-| [**SAP Joule Agents**](https://github.com/arnavdeore25/SAP-joule-agents) | AI agents built with SAP Joule Studio for the SAP Joule Developer Certification. | Includes agent specs, intents, guidelines and testing documentation for business-process automation. | Python, SAP Joule Studio |
-| [**AI Travel Planner (RAG)**](https://github.com/arnavdeore25/AI-Travel-Planner-with-RAG-Flask-Gemini-ChromaDB-) | RAG-powered trip planner using retrieval over a vector store. | Grounds itineraries in verified tourism data to improve factual accuracy over a plain chatbot. | Flask, Gemini API, ChromaDB, LangChain |
+| [**Prompt Token Optimizer**](https://github.com/arnavdeore25/Prompt-Token-Optimizer) | Web extension that cuts unnecessary tokens from prompts while preserving meaning and intent. | Runs against a local Ollama model, with a configurable target reduction and an optional meaning check. | JavaScript, Chrome Extension, Ollama |
 | [**StudyGenie**](https://github.com/arnavdeore25/StudyGenie-AI-Powered-Learning-Platform) | Flask app that turns uploaded PDFs into study material. | Generates summaries, quizzes, flashcards, translations and learning stories from one upload. | Flask, Python |
-| [**Starting with RAG**](https://github.com/arnavdeore25/Starting-with-RAG) | End-to-end RAG pipeline with history-aware generation. | Rewrites chat history into standalone search queries over a persistent vector store. | Python, ChromaDB |
-
-> ⭐ = flagship projects.
+| [**PyBattle**](https://github.com/arnavdeore25/PyBattle-The-Ultimate-Coding-Battle-Arena) | Gamified web app for learning Python through competitive battle modes. | Modes include Spot the Error, Code Under Time and Quiz Master. | Flask, SQLite |
 
 More in my [repositories](https://github.com/arnavdeore25?tab=repositories).
 
