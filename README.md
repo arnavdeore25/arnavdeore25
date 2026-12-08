@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner.svg?v=2" width="100%" alt="Arnav Deore - GenAI and Backend Developer"/>
+<img src="header-banner.svg" width="100%" alt="Deore Arnav Ravindra - GenAI and Backend Developer"/>
 
 <img src="https://img.shields.io/badge/Status-Open%20to%20Internships%20%26%20Full--time-00F5A0?style=for-the-badge&labelColor=0D1117" alt="Open to internships and full-time roles"/>
 <img src="https://img.shields.io/badge/Based%20in-Bengaluru-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="Based in Bengaluru"/>
