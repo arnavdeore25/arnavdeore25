@@ -1,38 +1,88 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#0D1117"/>
-      <stop offset="0.45" stop-color="#1F6FEB"/>
+      <stop offset="0.5" stop-color="#1F6FEB"/>
       <stop offset="1" stop-color="#8A2BE2"/>
+      <animateTransform attributeName="gradientTransform" type="translate" values="-0.25 0;0.25 0;-0.25 0" dur="12s" repeatCount="indefinite"/>
     </linearGradient>
     <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#fff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="c"><rect width="1000" height="260" rx="12"/></clipPath>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="card"><rect width="1000" height="260" rx="14"/></clipPath>
+    <clipPath id="nameClip"><text x="500" y="122" text-anchor="middle" class="n">DEORE ARNAV RAVINDRA</text></clipPath>
     <style>
-      .t { font-family: 'Segoe UI', Arial, sans-serif; text-anchor: middle; }
-      .name { font-size: 64px; font-weight: 700; fill: #fff; animation: rise 1s ease-out .2s backwards; }
-      .full { font-size: 54px; font-weight: 800; fill: #FFFFFF; letter-spacing: 4px; animation: rise 1s ease-out .7s backwards; }
-      .sub  { font-size: 19px; fill: #E6EDF3; animation: rise 1s ease-out 1.2s backwards; }
-      .line { stroke: #00F5A0; stroke-width: 2; animation: draw 1.2s ease-out 1s backwards; }
-      .dot  { animation: float 6s ease-in-out infinite; }
-      @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
-      @keyframes draw { from { stroke-dasharray: 360; stroke-dashoffset: 360; } to { stroke-dasharray: 360; stroke-dashoffset: 0; } }
-      @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
-      @keyframes sweep { from { transform: translateX(-400px); } to { transform: translateX(1400px); } }
+      .n { font-family: 'Segoe UI', Arial, sans-serif; font-size: 52px; font-weight: 800; letter-spacing: 4px; }
+      .tag { font-family: 'Consolas', 'Courier New', monospace; font-size: 20px; fill: #E6EDF3; }
+      .reveal { transform-box: fill-box; transform-origin: left center; animation: wipe 1.4s cubic-bezier(.7,0,.2,1) .3s backwards; }
+      .glow { animation: pulse 3.5s ease-in-out 2s infinite; }
+      .sweep { animation: sweep 4.5s ease-in-out 2s infinite; }
+      .type { transform-box: fill-box; transform-origin: left center; animation: type 2.2s steps(46) 1.6s backwards; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      .rule { animation: draw 1.2s ease-out 1.3s backwards; }
+      .node { animation: bob 7s ease-in-out infinite; }
+      .link { stroke-dasharray: 6 8; animation: flow 3s linear infinite; }
+      .ring { stroke-dasharray: 2600; animation: ring 6s linear infinite; }
+      @keyframes wipe { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+      @keyframes type { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+      @keyframes pulse { 0%,100% { opacity: .0; } 50% { opacity: .9; } }
+      @keyframes sweep { from { transform: translateX(-300px); } to { transform: translateX(1100px); } }
+      @keyframes blink { 0%,100% { opacity: 1; } 50% { opacity: 0; } }
+      @keyframes draw { from { stroke-dasharray: 400; stroke-dashoffset: 400; } to { stroke-dasharray: 400; stroke-dashoffset: 0; } }
+      @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+      @keyframes flow { to { stroke-dashoffset: -28; } }
+      @keyframes ring { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -2600; } }
     </style>
   </defs>
-  <g clip-path="url(#c)">
-    <rect width="1000" height="260" fill="url(#g)"/>
-    <circle class="dot" cx="120" cy="60" r="5" fill="#fff" fill-opacity=".35"/>
-    <circle class="dot" cx="880" cy="200" r="7" fill="#fff" fill-opacity=".25" style="animation-delay:-2s"/>
-    <circle class="dot" cx="820" cy="50" r="4" fill="#00F5A0" fill-opacity=".6" style="animation-delay:-4s"/>
-    <circle class="dot" cx="170" cy="205" r="6" fill="#00F5A0" fill-opacity=".4" style="animation-delay:-1s"/>
-    <rect y="0" width="300" height="260" fill="url(#shine)" style="animation: sweep 5s ease-in-out 1.5s infinite;"/>
-        <text class="t full" x="500" y="115">DEORE ARNAV RAVINDRA</text>
-    <line class="line" x1="320" y1="145" x2="680" y2="145"/>
-    <text class="t sub" x="500" y="195">GenAI &amp; Backend Developer | MCA @ CHRIST University</text>
+
+  <g clip-path="url(#card)">
+    <rect width="1000" height="260" fill="url(#bg)"/>
+
+    <!-- network of nodes -->
+    <g stroke="#fff" stroke-opacity=".28" stroke-width="1.2" fill="none">
+      <line class="link" x1="90" y1="55" x2="190" y2="130"/>
+      <line class="link" x1="190" y1="130" x2="120" y2="215"/>
+      <line class="link" x1="190" y1="130" x2="260" y2="60"/>
+      <line class="link" x1="910" y1="60" x2="810" y2="135"/>
+      <line class="link" x1="810" y1="135" x2="890" y2="210"/>
+      <line class="link" x1="810" y1="135" x2="740" y2="215"/>
+    </g>
+    <g fill="#00F5A0">
+      <circle class="node" cx="90" cy="55" r="5"/>
+      <circle class="node" cx="190" cy="130" r="7" style="animation-delay:-2s"/>
+      <circle class="node" cx="120" cy="215" r="5" style="animation-delay:-4s"/>
+      <circle class="node" cx="260" cy="60" r="4" style="animation-delay:-1s"/>
+      <circle class="node" cx="910" cy="60" r="5" style="animation-delay:-3s"/>
+      <circle class="node" cx="810" cy="135" r="7" style="animation-delay:-5s"/>
+      <circle class="node" cx="890" cy="210" r="5" style="animation-delay:-1.5s"/>
+      <circle class="node" cx="740" cy="215" r="4" style="animation-delay:-2.5s"/>
+    </g>
+
+    <!-- name: wipe reveal -->
+    <g class="reveal">
+      <text class="n" x="500" y="122" text-anchor="middle" fill="#fff" filter="url(#glow)">DEORE ARNAV RAVINDRA</text>
+      <text class="n" x="500" y="122" text-anchor="middle" fill="#fff">DEORE ARNAV RAVINDRA</text>
+    </g>
+    <!-- repeating shimmer, clipped to the letters -->
+    <g clip-path="url(#nameClip)">
+      <rect class="sweep" x="0" y="60" width="220" height="80" fill="url(#shine)"/>
+    </g>
+
+    <line class="rule" x1="330" y1="148" x2="670" y2="148" stroke="#00F5A0" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- typewriter tagline -->
+    <g class="type">
+      <text class="tag" x="240" y="198" textLength="520" lengthAdjust="spacing">GenAI &amp; Backend Developer | MCA @ CHRIST University</text>
+    </g>
+    <rect class="cursor" x="768" y="182" width="10" height="20" fill="#00F5A0"/>
+
+    <!-- animated border -->
+    <rect class="ring" x="2" y="2" width="996" height="256" rx="13" fill="none" stroke="#00F5A0" stroke-opacity=".7" stroke-width="2" stroke-dasharray="120 2480"/>
   </g>
 </svg>
