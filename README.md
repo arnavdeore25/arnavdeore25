@@ -11,7 +11,7 @@
 
 ## 👋 About Me
 
-MCA student at **CHRIST (Deemed to be) University, Bengaluru** (2026–28) with a BBA (Computer Applications) background. I build practical software across **backend systems, databases, GenAI and RAG**, pairing AI with solid engineering so the result is reliable, fast and respects user privacy. I've shipped projects through hackathons, academic work and research.
+MCA student at **CHRIST (Deemed to be) University, Bengaluru** (2026–28) with a BBA (Computer Applications) background. I build **GenAI and backend software** that is reliable, fast and privacy-minded, from **RAG pipelines** to tools powered by **local LLMs on Ollama**, so user data can stay on the user's machine. I've shipped projects through hackathons, academic work and research.
 
 ```python
 class Arnav:
