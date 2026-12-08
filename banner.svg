@@ -13,13 +13,13 @@
     <clipPath id="c"><rect width="1000" height="260" rx="12"/></clipPath>
     <style>
       .t { font-family: 'Segoe UI', Arial, sans-serif; text-anchor: middle; }
-      .name { font-size: 64px; font-weight: 700; fill: #fff; opacity: 0; animation: rise 1s ease-out .2s forwards; }
-      .full { font-size: 26px; font-weight: 600; fill: #00F5A0; letter-spacing: 6px; opacity: 0; animation: rise 1s ease-out .7s forwards; }
-      .sub  { font-size: 19px; fill: #E6EDF3; opacity: 0; animation: rise 1s ease-out 1.2s forwards; }
-      .line { stroke: #00F5A0; stroke-width: 2; stroke-dasharray: 360; stroke-dashoffset: 360; animation: draw 1.2s ease-out 1s forwards; }
+      .name { font-size: 64px; font-weight: 700; fill: #fff; animation: rise 1s ease-out .2s backwards; }
+      .full { font-size: 26px; font-weight: 600; fill: #00F5A0; letter-spacing: 6px; animation: rise 1s ease-out .7s backwards; }
+      .sub  { font-size: 19px; fill: #E6EDF3; animation: rise 1s ease-out 1.2s backwards; }
+      .line { stroke: #00F5A0; stroke-width: 2; animation: draw 1.2s ease-out 1s backwards; }
       .dot  { animation: float 6s ease-in-out infinite; }
       @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
-      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @keyframes draw { from { stroke-dasharray: 360; stroke-dashoffset: 360; } to { stroke-dasharray: 360; stroke-dashoffset: 0; } }
       @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-12px); } }
       @keyframes sweep { from { transform: translateX(-400px); } to { transform: translateX(1400px); } }
     </style>
@@ -30,7 +30,7 @@
     <circle class="dot" cx="880" cy="200" r="7" fill="#fff" fill-opacity=".25" style="animation-delay:-2s"/>
     <circle class="dot" cx="820" cy="50" r="4" fill="#00F5A0" fill-opacity=".6" style="animation-delay:-4s"/>
     <circle class="dot" cx="170" cy="205" r="6" fill="#00F5A0" fill-opacity=".4" style="animation-delay:-1s"/>
-    <rect y="0" width="300" height="260" fill="url(#shine)" style="animation: sweep 5s ease-in-out 1.5s infinite; transform: translateX(-400px)"/>
+    <rect y="0" width="300" height="260" fill="url(#shine)" style="animation: sweep 5s ease-in-out 1.5s infinite;"/>
     <text class="t name" x="500" y="100">Arnav Deore</text>
     <text class="t full" x="500" y="145">DEORE ARNAV RAVINDRA</text>
     <line class="line" x1="320" y1="162" x2="680" y2="162"/>
