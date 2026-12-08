@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="0.5" stop-color="#1F6FEB"/>
+      <stop offset="1" stop-color="#8A2BE2"/>
+    </linearGradient>
+    <style>
+      text { font-family: 'Segoe UI', Arial, sans-serif; text-anchor: middle; }
+      .name { font-size: 56px; font-weight: 700; fill: #FFFFFF; animation: fade 1.2s ease-out .2s backwards; }
+      .tag  { font-size: 20px; fill: #E6EDF3; animation: fade 1.2s ease-out .9s backwards; }
+      .rule { stroke: #00F5A0; stroke-width: 2; animation: fade 1.2s ease-out .6s backwards; }
+      @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    </style>
+  </defs>
+  <rect width="1000" height="220" rx="14" fill="url(#bg)"/>
+  <text class="name" x="500" y="108">Deore Arnav Ravindra</text>
+  <line class="rule" x1="400" y1="130" x2="600" y2="130"/>
+  <text class="tag" x="500" y="170">GenAI &amp; Backend Developer | MCA @ CHRIST University</text>
+</svg>
