@@ -30,10 +30,10 @@ class Arnav:
 | Project | What it does | Highlights | Stack |
 |---|---|---|---|
 | [**Prompt Token Optimizer**](https://github.com/arnavdeore25/Prompt-Token-Optimizer) | Web extension that cuts unnecessary tokens from prompts while preserving meaning and intent. | Runs against a local Ollama model, with a configurable target reduction and an optional meaning check. | JavaScript, Chrome Extension, Ollama |
+| [**SAP Joule Agents**](https://github.com/arnavdeore25/SAP-joule-agents) | AI agents built with SAP Joule Studio for the SAP Joule Developer Certification. | Includes agent specs, intents, guidelines and testing documentation for business-process automation. | Python, SAP Joule Studio |
 | [**StudyGenie**](https://github.com/arnavdeore25/StudyGenie-AI-Powered-Learning-Platform) | Flask app that turns uploaded PDFs into study material. | Generates summaries, quizzes, flashcards, translations and learning stories from one upload. | Flask, Python |
 | [**PyBattle**](https://github.com/arnavdeore25/PyBattle-The-Ultimate-Coding-Battle-Arena) | Gamified web app for learning Python through competitive battle modes. | Modes include Spot the Error, Code Under Time and Quiz Master. | Flask, SQLite |
 
-More in my [repositories](https://github.com/arnavdeore25?tab=repositories).
 
 ---
 
