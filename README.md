@@ -27,14 +27,16 @@ class Arnav:
 
 ## 🚀 Featured Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Prompt Token Optimizer**](https://github.com/arnavdeore25/Prompt-Token-Optimizer) | Web extension that cuts unnecessary tokens from prompts while preserving meaning and intent. | JavaScript, Chrome Extension |
-| [**GraphMind RAG System**](https://github.com/arnavdeore25/GraphMind-RAG-System-for-Cross-Document-Retrieval) | Cross-document question answering that combines vector search with a knowledge graph. | Python, RAG, Knowledge Graph |
-| [**SAP Joule Agents**](https://github.com/arnavdeore25/SAP-joule-agents) | AI agents built with SAP Joule Studio for the SAP Joule Developer Certification. | Python, SAP Joule Studio |
-| [**AI Travel Planner (RAG)**](https://github.com/arnavdeore25/AI-Travel-Planner-with-RAG-Flask-Gemini-ChromaDB-) | RAG-powered trip planner using retrieval over a vector store. | Flask, Gemini API, ChromaDB, LangChain |
-| [**StudyGenie**](https://github.com/arnavdeore25/StudyGenie-AI-Powered-Learning-Platform) | Flask app that summarizes uploaded PDFs for faster studying. | Flask, Python |
-| [**Starting with RAG**](https://github.com/arnavdeore25/Starting-with-RAG) | End-to-end RAG pipeline with history-aware generation. | Python, ChromaDB |
+| Project | What it does | Highlights | Stack |
+|---|---|---|---|
+| ⭐ [**Prompt Token Optimizer**](https://github.com/arnavdeore25/Prompt-Token-Optimizer) | Web extension that cuts unnecessary tokens from prompts while preserving meaning and intent. | Runs against a local Ollama model, with a configurable target reduction and an optional meaning check. | JavaScript, Chrome Extension, Ollama |
+| ⭐ [**GraphMind RAG System**](https://github.com/arnavdeore25/GraphMind-RAG-System-for-Cross-Document-Retrieval) | Cross-document question answering that combines vector search with a knowledge graph. | Answers questions that span multiple documents by pairing semantic retrieval with graph relationships. | Python, RAG, Knowledge Graph |
+| [**SAP Joule Agents**](https://github.com/arnavdeore25/SAP-joule-agents) | AI agents built with SAP Joule Studio for the SAP Joule Developer Certification. | Includes agent specs, intents, guidelines and testing documentation for business-process automation. | Python, SAP Joule Studio |
+| [**AI Travel Planner (RAG)**](https://github.com/arnavdeore25/AI-Travel-Planner-with-RAG-Flask-Gemini-ChromaDB-) | RAG-powered trip planner using retrieval over a vector store. | Grounds itineraries in verified tourism data to improve factual accuracy over a plain chatbot. | Flask, Gemini API, ChromaDB, LangChain |
+| [**StudyGenie**](https://github.com/arnavdeore25/StudyGenie-AI-Powered-Learning-Platform) | Flask app that turns uploaded PDFs into study material. | Generates summaries, quizzes, flashcards, translations and learning stories from one upload. | Flask, Python |
+| [**Starting with RAG**](https://github.com/arnavdeore25/Starting-with-RAG) | End-to-end RAG pipeline with history-aware generation. | Rewrites chat history into standalone search queries over a persistent vector store. | Python, ChromaDB |
+
+> ⭐ = flagship projects.
 
 More in my [repositories](https://github.com/arnavdeore25?tab=repositories).
 
