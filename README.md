@@ -37,6 +37,18 @@ class Arnav:
 
 ---
 
+## 📈 Activity
+
+<p align="center">
+<img src="https://streak-stats.demolab.com/?user=arnavdeore25&theme=dark&hide_border=true&background=0D1117&ring=8A2BE2&fire=00F5A0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F5A0&sideLabels=E6EDF3&dates=8B949E" alt="Total contributions, current streak and longest streak"/>
+</p>
+
+<p align="center">
+<img src="https://img.shields.io/github/last-commit/arnavdeore25/Prompt-Token-Optimizer?style=for-the-badge&label=Last%20commit%20%7C%20Prompt%20Token%20Optimizer&labelColor=0D1117&color=1F6FEB" alt="Date of the last commit to Prompt Token Optimizer"/>
+</p>
+
+---
+
 ## 🛠️ Tech Stack
 
 **Core**
