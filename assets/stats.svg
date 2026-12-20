@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150" role="img" aria-label="866 contributions, 1 day current streak, 13 day longest streak, last contribution 20 Dec 2026">
+  <title>866 contributions, 1 day current streak, 13 day longest streak, last contribution 20 Dec 2026</title>
+  <style>
+    text { font-family: 'Segoe UI', Arial, sans-serif; text-anchor: middle; }
+    .v { font-size: 40px; font-weight: 700; }
+    .l { font-size: 14px; fill: #8B949E; }
+    .h { font-size: 12px; fill: #6E7681; text-anchor: start; letter-spacing: 1px; }
+    .f { font-size: 11px; fill: #6E7681; text-anchor: end; }
+  </style>
+  <rect x=".5" y=".5" width="839" height="149" rx="14" fill="#0D1117" stroke="#30363D"/>
+  <text class="h" x="28" y="32">CONTRIBUTIONS</text>
+  <text x="140" y="78" class="v" fill="#FFFFFF">866</text><text x="140" y="104" class="l">Total contributions</text>
+  <text x="350" y="78" class="v" fill="#00F5A0">1</text><text x="350" y="104" class="l">Current streak (days)</text>
+  <text x="560" y="78" class="v" fill="#8A2BE2">13</text><text x="560" y="104" class="l">Longest streak (days)</text>
+  <text x="740" y="78" class="v" fill="#1F6FEB">20 Dec</text><text x="740" y="104" class="l">Last contribution</text>
+  <line x1="245" y1="52" x2="245" y2="116" stroke="#30363D"/>
+  <line x1="455" y1="52" x2="455" y2="116" stroke="#30363D"/>
+  <line x1="650" y1="52" x2="650" y2="116" stroke="#30363D"/>
+  <text class="f" x="812" y="138">Updated 20 Dec 2026</text>
+</svg>
