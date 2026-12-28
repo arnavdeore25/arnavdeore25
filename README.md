@@ -1,8 +1,8 @@
-<img src="assets/banner.svg" width="100%" alt="Arnav - GenAI and Backend Developer"/>
+<img src="assets/header.svg" width="100%" alt="Arnav - GenAI and Backend Developer"/>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/arnav-deore/"><img src="https://img.shields.io/badge/LinkedIn-Arnav%20Deore-1F6FEB?style=for-the-badge&labelColor=0D1117" alt="LinkedIn"/></a>
-  <a href="mailto:arnavdeore07@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-00F5A0?style=for-the-badge&labelColor=0D1117" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/arnav-deore/"><img src="https://img.shields.io/badge/LinkedIn-Arnav%20Deore-f97316?style=for-the-badge&labelColor=18181b" alt="LinkedIn"/></a>
+  <a href="mailto:arnavdeore07@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-10b981?style=for-the-badge&labelColor=18181b" alt="Email"/></a>
 </p>
 
 <img src="assets/stats.svg" width="100%" alt="Total contributions, current streak, longest streak and last contribution date"/>

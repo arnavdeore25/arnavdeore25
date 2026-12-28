@@ -65,19 +65,19 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewB
   <style>
     text {{ font-family: 'Segoe UI', Arial, sans-serif; text-anchor: middle; }}
     .v {{ font-size: 40px; font-weight: 700; }}
-    .l {{ font-size: 14px; fill: #8B949E; }}
-    .h {{ font-size: 12px; fill: #6E7681; text-anchor: start; letter-spacing: 1px; }}
-    .f {{ font-size: 11px; fill: #6E7681; text-anchor: end; }}
+    .l {{ font-size: 14px; fill: #71717a; }}
+    .h {{ font-size: 12px; fill: #71717a; text-anchor: start; letter-spacing: 1px; }}
+    .f {{ font-size: 11px; fill: #71717a; text-anchor: end; }}
   </style>
-  <rect x=".5" y=".5" width="839" height="149" rx="14" fill="#0D1117" stroke="#30363D"/>
+  <rect x=".5" y=".5" width="839" height="149" rx="16" fill="#18181b" stroke="#3f3f46"/>
   <text class="h" x="28" y="32">CONTRIBUTIONS</text>
-  {tile(140, total, "Total contributions", "#FFFFFF")}
-  {tile(350, cur_streak, "Current streak (days)", "#00F5A0")}
-  {tile(560, longest, "Longest streak (days)", "#8A2BE2")}
-  {tile(740, last.split(" 20")[0], "Last contribution", "#1F6FEB")}
-  <line x1="245" y1="52" x2="245" y2="116" stroke="#30363D"/>
-  <line x1="455" y1="52" x2="455" y2="116" stroke="#30363D"/>
-  <line x1="650" y1="52" x2="650" y2="116" stroke="#30363D"/>
+  {tile(140, total, "Total contributions", "#fafafa")}
+  {tile(350, cur_streak, "Current streak (days)", "#10b981")}
+  {tile(560, longest, "Longest streak (days)", "#f97316")}
+  {tile(740, last.split(" 20")[0], "Last contribution", "#a1a1aa")}
+  <line x1="245" y1="52" x2="245" y2="116" stroke="#3f3f46"/>
+  <line x1="455" y1="52" x2="455" y2="116" stroke="#3f3f46"/>
+  <line x1="650" y1="52" x2="650" y2="116" stroke="#3f3f46"/>
   <text class="f" x="812" y="138">Updated {updated}</text>
 </svg>
 '''
